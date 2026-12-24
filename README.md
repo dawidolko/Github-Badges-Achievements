@@ -1,6 +1,4 @@
----
 redirect_to: achievements.dawidolko.pl
----
 
 <p align="center">
   <a href="https://achievements.dawidolko.pl/"><img src="docs/readme/banner.webp" alt="GitHub Achievements: resource. Every badge, with the numbers behind it" width="100%"></a>
@@ -21,7 +19,7 @@ redirect_to: achievements.dawidolko.pl
 
 # GitHub Achievements
 
-> 🏅 **Every badge, with the numbers behind it** — a complete reference for GitHub profile achievements and the thresholds each tier requires
+> **Every badge, with the numbers behind it** — a complete reference for GitHub profile achievements and the thresholds each tier requires
 
 Based on [GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) by Kamil Jankowski ([drknzz](https://github.com/drknzz)), MIT licence. Badge artwork belongs to GitHub. This project is not affiliated with or endorsed by GitHub.
 
@@ -36,20 +34,16 @@ It also covers what the official documentation leaves out — the skin-tone vari
 
 **Browse online:** [achievements.dawidolko.pl](https://achievements.dawidolko.pl)
 
-**[Live site](https://achievements.dawidolko.pl/)** · [Screenshots](#️-screenshots)
+**[Live site](https://achievements.dawidolko.pl/)** · [Screenshots](#screenshots)
 
----
+## What Is Here
 
-## 🎯 What Is Here
-
-- **Every achievement with its thresholds** — the default, bronze, silver and gold requirements side by side, so you can see how far the next tier is.
-- **Honest about the unknowns** — where GitHub has never published a threshold, the table says `(?)` instead of inventing a number.
-- **Skin-tone variants** — the badges that have them, and what they look like.
-- **Badges no longer earnable** — Arctic Code Vault Contributor and Mars 2020 Contributor, kept for the record.
-- **How tiers and highlights work** — what promotes a badge, and which ones surface on a profile.
-- **Every image in the repository** — the badge artwork is committed, so the tables render even if an external host disappears.
-
----
+- **Every achievement with its thresholds**: the default, bronze, silver and gold requirements side by side, so you can see how far the next tier is.
+- **Honest about the unknowns**: where GitHub has never published a threshold, the table says `(?)` instead of inventing a number.
+- **Skin-tone variants**: the badges that have them, and what they look like.
+- **Badges no longer earnable**: Arctic Code Vault Contributor and Mars 2020 Contributor, kept for the record.
+- **How tiers and highlights work**: what promotes a badge, and which ones surface on a profile.
+- **Every image in the repository**: the badge artwork is committed, so the tables render even if an external host disappears.
 
 # Displaying Achievements
 
@@ -394,37 +388,33 @@ If you have questions or suggestions on how to improve the information on this p
   <img align="center" width="50%" src="images/PullShark_Animated.gif">
 </div>
 
----
-
-## 🖼️ Screenshots
+## Screenshots
 
 <p align="center">
   <img src="docs/readme/desktop.webp" alt="GitHub Achievements on a desktop screen" width="74%">
   <img src="docs/readme/mobile.webp" alt="GitHub Achievements on a phone" width="22%">
 </p>
 
----
-
-## ♿ Accessibility
+## Accessibility
 
 An accessibility panel in the corner of every page changes text size, contrast, font and motion, and remembers the choice on the device. It sits on top of the markup and does not replace accessible markup.
 
-## 🎬 Demo
+## Demo
 
 <p align="center">
   <img src="docs/readme/demo.webp" alt="GitHub Achievements: a short scroll through the live site" width="80%">
 </p>
 
----
+## Support
 
-## 📄 License
+If GitHub Achievements was useful to you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
+
+## License
 
 MIT © [Dawid Olko](https://dawidolko.pl), including text and images from [GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements), MIT © Kamil Jankowski. GitHub's badge artwork is not covered by this licence, see [CREDITS.md](CREDITS.md).
 
----
+## Author
 
-## 👨‍💻 Author
+**Dawid Olko**, Fullstack / AI Developer
 
-**Dawid Olko** · Fullstack / AI Developer
-
-[Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
