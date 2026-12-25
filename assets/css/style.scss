@@ -111,7 +111,12 @@ th {
   color: #d7d7d7;
 }
 
-.crumbs {
+body {
+  background-color: #1c1c1c;
+}
+
+nav.crumbs {
+  display: block;
   margin: 0 0 20px;
 }
 
