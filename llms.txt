@@ -5,6 +5,13 @@
 ## Pages
 
 - [Achievements guide](https://achievements.dawidolko.pl/): Every GitHub achievement and badge, with tiers and how to get each one.
+- [Quickdraw](https://achievements.dawidolko.pl/quickdraw/): Close an issue or a pull request within 5 minutes of opening it.
+- [YOLO](https://achievements.dawidolko.pl/yolo/): Merge a pull request without a code review.
+- [Pull Shark](https://achievements.dawidolko.pl/pull-shark/): Have pull requests that you opened merged.
+- [Galaxy Brain](https://achievements.dawidolko.pl/galaxy-brain/): Have answers in GitHub Discussions marked as the answer.
+- [Pair Extraordinaire](https://achievements.dawidolko.pl/pair-extraordinaire/): Have a coauthored commit in a merged pull request.
+- [Starstruck](https://achievements.dawidolko.pl/starstruck/): Create a repository that reaches 16 stars.
+- [Public Sponsor](https://achievements.dawidolko.pl/public-sponsor/): Sponsor a developer or an organisation through GitHub Sponsors.
 
 ## Source
 

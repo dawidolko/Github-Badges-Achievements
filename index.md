@@ -2,38 +2,26 @@
 redirect_to: achievements.dawidolko.pl
 ---
 
-# Github-Badges-Achievements
-  
 <div align="center"><img src="/assets/site/d9d072e7-c47d-4ddd-83f6-8e7717a721b8-png-aca738fc.webp" alt="GitHub mark" width="120" height="120" fetchpriority="high"></div>
 
-# Displaying Achievements 
-
-Displaying achievements on your profile is completely optional; by default, they can be seen by anyone viewing your public profile.
+GitHub achievements are the round badges in the left column of a profile. Seven can be earned today, two were announced and never opened to everybody, and two belong to events that ended.
 {: .lede}
 
-You can opt out from having achievements displayed on your profile by going to your [profile settings](https://github.com/settings).
-{: .lede}
+# GitHub achievements list
 
-# Complete list of all GitHub Profile badges and Achievements
-
-Displaying achievements on your profile is completely optional; by default, they can be seen by anyone viewing your public profile.
-{: .lede}
-
-You can opt out from having achievements displayed on your profile by going to your [profile settings](https://github.com/settings).
-
-<br>
+Choose a name for its guide.
 
 | Badge | Name | How to get                                                                                                                                                       |
 | :---: | --- |------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <img src="/assets/site/vements-heart-on-your-sleeve-default-png-30870d25.webp" alt="Achievement badge Heart On Your Sleeve" width="256" height="256" loading="lazy" decoding="async"> | **Heart On Your Sleeve** | React to something on GitHub with a ❤️ emoji **(Being tested)** |
 | <img src="/assets/site/-achievements-open-sourcerer-default-png-316d2a1f.webp" alt="Achievement badge Open Sourcerer" width="256" height="256" loading="lazy" decoding="async"> | **Open Sourcerer** | User had PRs merged in multiple public repositories **(Being tested)** |
-| <img src="/assets/site/file-achievements-starstruck-default-png-a1e16a9c.webp" alt="Achievement badge Starstruck" width="256" height="256" loading="lazy" decoding="async"> | **Starstruck** | Created a repository that has **16 stars**.                                                                                              |
-| <img src="/assets/site/ofile-achievements-quickdraw-default-png-4d858fdc.webp" alt="Achievement badge Quickdraw" width="256" height="256" loading="lazy" decoding="async"> | **Quickdraw** | Closed an issue or a pull request within 5 min of opening.                                                                                                       |
-| <img src="/assets/site/evements-pair-extraordinaire-default-png-5732253c.webp" alt="Achievement badge Pair Extraordinaire" width="256" height="256" loading="lazy" decoding="async"> | **Pair Extraordinaire** | Coauthored in a **two** or merged pull request.                                                                                             |
-| <img src="/assets/site/file-achievements-pull-shark-default-png-ae1dbbcc.webp" alt="Achievement badge Pull Shark" width="256" height="256" loading="lazy" decoding="async"> | **Pull Shark** | **2 pull requests** merged.                                                                                                            |
-| <img src="/assets/site/le-achievements-galaxy-brain-default-png-b8d6abc3.webp" alt="Achievement badge Galaxy Brain" width="256" height="256" loading="lazy" decoding="async"> | **Galaxy Brain** | 2 accepted answers.                                                                                                                      |
-| <img src="/assets/site/es-profile-achievements-yolo-default-png-4aabe882.webp" alt="Achievement badge YOLO" width="256" height="256" loading="lazy" decoding="async"> | **YOLO** | Merged **at least one** pull request without code review .                                                                                                       |
-| <img src="/assets/site/-achievements-public-sponsor-default-png-b25856ff.webp" alt="Achievement badge Public Sponsor" width="256" height="256" loading="lazy" decoding="async"> | **Public Sponsor** | Sponsoring open source work via [GitHub Sponsors](https://github.com/sponsors)                                                                                  |
+| <img src="/assets/site/file-achievements-starstruck-default-png-a1e16a9c.webp" alt="Achievement badge Starstruck" width="256" height="256" loading="lazy" decoding="async"> | [**Starstruck**](/starstruck/) | Created a repository that has **16 stars**.                                                                                              |
+| <img src="/assets/site/ofile-achievements-quickdraw-default-png-4d858fdc.webp" alt="Achievement badge Quickdraw" width="256" height="256" loading="lazy" decoding="async"> | [**Quickdraw**](/quickdraw/) | Closed an issue or a pull request within 5 min of opening.                                                                                                       |
+| <img src="/assets/site/evements-pair-extraordinaire-default-png-5732253c.webp" alt="Achievement badge Pair Extraordinaire" width="256" height="256" loading="lazy" decoding="async"> | [**Pair Extraordinaire**](/pair-extraordinaire/) | Coauthored in a **two** or merged pull request.                                                                                             |
+| <img src="/assets/site/file-achievements-pull-shark-default-png-ae1dbbcc.webp" alt="Achievement badge Pull Shark" width="256" height="256" loading="lazy" decoding="async"> | [**Pull Shark**](/pull-shark/) | **2 pull requests** merged.                                                                                                            |
+| <img src="/assets/site/le-achievements-galaxy-brain-default-png-b8d6abc3.webp" alt="Achievement badge Galaxy Brain" width="256" height="256" loading="lazy" decoding="async"> | [**Galaxy Brain**](/galaxy-brain/) | 2 accepted answers.                                                                                                                      |
+| <img src="/assets/site/es-profile-achievements-yolo-default-png-4aabe882.webp" alt="Achievement badge YOLO" width="256" height="256" loading="lazy" decoding="async"> | [**YOLO**](/yolo/) | Merged **at least one** pull request without code review .                                                                                                       |
+| <img src="/assets/site/-achievements-public-sponsor-default-png-b25856ff.webp" alt="Achievement badge Public Sponsor" width="256" height="256" loading="lazy" decoding="async"> | [**Public Sponsor**](/public-sponsor/) | Sponsoring open source work via [GitHub Sponsors](https://github.com/sponsors)                                                                                  |
 | <img src="/assets/site/ements-mars-2020-contributor-default-png-23dd52dd.webp" alt="Achievement badge Mars 2020 Contributor" width="256" height="256" loading="lazy" decoding="async"> | **Mars 2020 Contributor** | Contributed code to repositories used in the [Mars 2020 Helicopter Mission](https://github.com/readme/featured/nasa-ingenuity-helicopter). *Now unable to earn.* |
 | <img src="/assets/site/rctic-code-vault-contributor-default-png-5d1b6747.webp" alt="Achievement badge 2020 GitHub Archive Program" width="256" height="256" loading="lazy" decoding="async"> | **Arctic Code Vault Contributor** | Contributed code to a repository in the [2020 GitHub Archive Program](https://archiveprogram.github.com/). *Now unable to earn.*                                 |
 
@@ -72,6 +60,24 @@ Some Achievements not only have the base version, but also tiers.
 | <img src="/assets/site/b3625c23-bfd6-4492-b828-56ed91c45f52-svg-f7ed6bc2.svg" alt="Light badge GitHub Campus Expert" width="16" height="16" loading="lazy" decoding="async"> | **GitHub Campus Expert** | Participate in the [GitHub Campus Program](https://education.github.com/experts) |
 | <img src="/assets/site/79a0a626-1c1a-4d60-afdf-50ad001d7b21-svg-211a4019.svg" alt="Dark badge Security advisory credit" width="16" height="16" loading="lazy" decoding="async"> | **Security advisory credit** | Have your security advisory submitted to the [GitHub Advisory Database](https://github.com/advisories) accepted |
 
+# Questions about GitHub achievements
+
+## How many GitHub achievements are there?
+
+Eleven badges are known. Seven can be earned today: [Quickdraw](/quickdraw/), [YOLO](/yolo/), [Pull Shark](/pull-shark/), [Galaxy Brain](/galaxy-brain/), [Pair Extraordinaire](/pair-extraordinaire/), [Starstruck](/starstruck/) and [Public Sponsor](/public-sponsor/). Heart On Your Sleeve and Open Sourcerer were seen in tests only. Mars 2020 Contributor and Arctic Code Vault Contributor can no longer be earned.
+
+## Which GitHub achievement is the easiest?
+
+[Quickdraw](/quickdraw/): open an issue in your own repository and close it within five minutes. [YOLO](/yolo/) takes one merged pull request.
+
+## Does GitHub publish the requirements?
+
+No. GitHub says it [intentionally does not publish specific eligibility criteria](https://docs.github.com/en/account-and-profile/reference/profile-reference). The numbers on this page come from what people observed on their profiles.
+
+## How do I hide my achievements?
+
+Achievements are visible on a public profile by default. You can turn them off in your [profile settings](https://github.com/settings/profile).
+
 # More information ℹ️
 
 You can find more information about GitHub Badges under this [link](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#displaying-badges-on-your-profile).
@@ -101,7 +107,7 @@ Here we show you how to get GitHub Achievement pin's step by step :)
 <br>
 
 <div align="center">
-<a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.quickdraw.md">
+<a href="/quickdraw/">
 <img src="/assets/site/assets-badges-quickdraw-png-baca6ca4.webp" alt="QuickDraw badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -115,13 +121,13 @@ Quickdraw has one of the easiest ways to receive . and you can receive it by jus
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.quickdraw.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Quickdraw" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/quickdraw/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Quickdraw" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.yolo.md">
+<a href="/yolo/">
 <img src="/assets/site/assets-badges-yolo-png-18450bde.webp" alt="Yolo badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -135,13 +141,13 @@ Yolo is one of the most beautiful achievements of Github, which can give a very 
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.yolo.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Yolo" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/yolo/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Yolo" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center">
-<a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.galaxy-brain.md">
+<a href="/galaxy-brain/">
 <img src="/assets/site/assets-badges-galaxybrain-png-f7a923c8.webp" alt="GalaxyBrain badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -155,13 +161,13 @@ Getting Galaxy Brain is more difficult than the previous two achievements. And t
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.galaxy-brain.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Galaxy Brain" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/galaxy-brain/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Galaxy Brain" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center">
-<a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.pull-shark.md">
+<a href="/pull-shark/">
 <img src="/assets/site/assets-badges-pullshark-png-ee0aa287.webp" alt="PullShark badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -175,13 +181,13 @@ To get pull shark you need to make 2 merged pull request, you will get the one p
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.pull-shark.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Pull Shark" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/pull-shark/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Pull Shark" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center">
-<a href="assets/steps/README.starstruck.md">
+<a href="/starstruck/">
 <img src="/assets/site/assets-badges-starstruck-png-5f6aa80a.webp" alt="Starstruck badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -195,13 +201,13 @@ It's too simple to get Starstruck Achievement & you have few steps to get Starst
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.starstruck.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Starstruck" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/starstruck/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Starstruck" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center">
-<a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.pair-extraordinaire.md">
+<a href="/pair-extraordinaire/">
 <img src="/assets/site/assets-badges-pairextraordinaire-png-d62ac1f1.webp" alt="PairExtraordinaire badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -215,13 +221,13 @@ You can earn the pair extraordinaire badge by co-authoring a pull request that t
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.pair-extraordinaire.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Pair Extraordinaire" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/pair-extraordinaire/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Pair Extraordinaire" width="175" height="47" loading="lazy" decoding="async"></a></div>
 <hr>
 
 <br>
 
 <div align="center">
-<a href="assets/steps/README.publicsponsor.md">
+<a href="/public-sponsor/">
 <img src="/assets/site/assets-badges-publicsponsor-png-9e19178e.webp" alt="PublicSponsor badge" width="296" height="296" loading="lazy" decoding="async">
 </a>
 </div>
@@ -235,7 +241,7 @@ You just need to make a donation to some open source contributor.
 - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 {: .lede}
 
-<div align="center"><a href="https://github.com/dawidolko/Github-Badges-Achievements/blob/main/assets/steps/README.publicsponsor.md"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Publicsponsor" width="175" height="47" loading="lazy" decoding="async"></a></div>
+<div align="center"><a href="/public-sponsor/"><img src="/assets/site/assets-img-btn-png-05687f00.webp" alt="How to get Publicsponsor" width="175" height="47" loading="lazy" decoding="async"></a></div>
 
 <hr>
 

@@ -1,13 +1,76 @@
 {
- "index.md": {
-  "label": "GitHub Achievements",
-  "title": "GitHub Achievements and Badges: How to Get Each One",
-  "description": "A complete list of GitHub profile achievements and badges, with tiers and step by step guides for Quickdraw, YOLO, Pull Shark and more.",
-  "lang": "en",
-  "levels": [
-   "1>2",
-   "2>3"
-  ],
-  "swaps": []
- }
+  "index.md": {
+    "label": "GitHub Achievements",
+    "title": "GitHub Achievements List: All Badges and How to Get Them",
+    "description": "Every GitHub achievement in one list: what earns it, the bronze, silver and gold tiers, and a step by step guide for each badge you can still get.",
+    "lang": "en",
+    "levels": [
+      "1>2",
+      "2>3"
+    ],
+    "swaps": []
+  },
+  "quickdraw.md": {
+    "label": "Quickdraw",
+    "title": "Quickdraw GitHub Achievement: How to Get It",
+    "description": "Close an issue or a pull request within 5 minutes of opening it and GitHub adds the Quickdraw badge to your profile. The steps, and why it may not show up.",
+    "lang": "en",
+    "h1": "How to get the Quickdraw achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "yolo.md": {
+    "label": "YOLO",
+    "title": "YOLO GitHub Achievement: How to Get the Badge",
+    "description": "The YOLO badge on GitHub is for merging a pull request without a code review. What to do step by step in a repository of your own, and what people report.",
+    "lang": "en",
+    "h1": "How to get the YOLO achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "pull-shark.md": {
+    "label": "Pull Shark",
+    "title": "Pull Shark GitHub Achievement: Tiers and How to Get It",
+    "description": "Pull Shark needs 2 merged pull requests, bronze 16, silver 128 and gold 1024. How to open pull requests that get merged and which ones count.",
+    "lang": "en",
+    "h1": "How to get the Pull Shark achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "galaxy-brain.md": {
+    "label": "Galaxy Brain",
+    "title": "Galaxy Brain GitHub Achievement: Tiers and How to Get It",
+    "description": "Galaxy Brain needs 2 accepted answers in GitHub Discussions, bronze 8, silver 16 and gold 32. Where to find open questions and what makes an answer count.",
+    "lang": "en",
+    "h1": "How to get the Galaxy Brain achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "pair-extraordinaire.md": {
+    "label": "Pair Extraordinaire",
+    "title": "Pair Extraordinaire GitHub Achievement: How to Get It",
+    "description": "Pair Extraordinaire is for coauthored commits in a merged pull request: 1 for the badge, 10 bronze, 24 silver, 48 gold. The exact Co-authored-by line to write.",
+    "lang": "en",
+    "h1": "How to get the Pair Extraordinaire achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "starstruck.md": {
+    "label": "Starstruck",
+    "title": "Starstruck GitHub Achievement: Stars for Each Tier",
+    "description": "Starstruck appears when one repository of yours reaches 16 stars, bronze at 128, silver at 512 and gold at 4096. What counts and what helps a project get stars.",
+    "lang": "en",
+    "h1": "How to get the Starstruck achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  },
+  "public-sponsor.md": {
+    "label": "Public Sponsor",
+    "title": "Public Sponsor GitHub Achievement: How to Get It",
+    "description": "The Public Sponsor badge is for sponsoring an open source developer or organisation through GitHub Sponsors. The steps, and how to keep it public or private.",
+    "lang": "en",
+    "h1": "How to get the Public Sponsor achievement on GitHub",
+    "levels": [],
+    "swaps": []
+  }
 }

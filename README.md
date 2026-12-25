@@ -39,6 +39,7 @@ It also covers what the official documentation leaves out — the skin-tone vari
 ## What Is Here
 
 - **Every achievement with its thresholds**: the default, bronze, silver and gold requirements side by side, so you can see how far the next tier is.
+- **A guide for each badge on the site**: [Quickdraw](https://achievements.dawidolko.pl/quickdraw/), [YOLO](https://achievements.dawidolko.pl/yolo/), [Pull Shark](https://achievements.dawidolko.pl/pull-shark/), [Galaxy Brain](https://achievements.dawidolko.pl/galaxy-brain/), [Pair Extraordinaire](https://achievements.dawidolko.pl/pair-extraordinaire/), [Starstruck](https://achievements.dawidolko.pl/starstruck/) and [Public Sponsor](https://achievements.dawidolko.pl/public-sponsor/).
 - **Honest about the unknowns**: where GitHub has never published a threshold, the table says `(?)` instead of inventing a number.
 - **Skin-tone variants**: the badges that have them, and what they look like.
 - **Badges no longer earnable**: Arctic Code Vault Contributor and Mars 2020 Contributor, kept for the record.
@@ -411,7 +412,7 @@ If GitHub Achievements was useful to you, you can support further work through [
 
 ## License
 
-MIT © [Dawid Olko](https://dawidolko.pl), including text and images from [GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements), MIT © Kamil Jankowski. GitHub's badge artwork is not covered by this licence, see [CREDITS.md](CREDITS.md).
+MIT © [Dawid Olko](https://dawidolko.pl), including text and images from [GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements), MIT © Kamil Jankowski. The guides in `assets/steps/` with their screenshots come from [Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements) and stay under GPL-3.0. GitHub's badge artwork is not covered by this licence, see [CREDITS.md](CREDITS.md).
 
 ## Author
 

@@ -4,6 +4,14 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+### Added
+- A page for each of the seven achievements that can be earned: what it takes, its tiers, the steps, commands to copy, what to do when the badge does not show up, and answers to common questions.
+- Answers to common questions on the home page.
+- Credit for the older step by step guides and their screenshots: they come from 4xmen/Get-Github-Achievements and stay under GPL-3.0 (`CREDITS.md`).
+
+### Changed
+- The home page opens with the list, and every name leads to its guide on the site instead of a file on GitHub.
+
 ## 4.1 (2026-12-07)
 
 The achievements site becomes an installable app with support links, serves its badges itself and gets faster fonts and SEO and accessibility fixes.
