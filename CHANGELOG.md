@@ -11,6 +11,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ### Changed
 - The home page opens with the list, and every name leads to its guide on the site instead of a file on GitHub.
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 
 ## 4.1 (2026-12-07)
 
