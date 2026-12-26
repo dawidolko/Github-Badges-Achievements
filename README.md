@@ -181,7 +181,7 @@ Some Achievements not only have the base version, but also tiers.
 
 ## Do you have some ideas?
 
-If you have questions or suggestions on how to improve the information on this page, you can always write to [issues](https://github.com/github-profile-achievements/english/issues).
+If you have questions or suggestions on how to improve the information on this page, you can always write to [issues](https://github.com/dawidolko/Github-Badges-Achievements/issues).
 
 # Achievements & Display 🏅
 
