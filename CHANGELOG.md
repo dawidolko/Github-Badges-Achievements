@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 4.2 (2026-12-26)
+
+A page for each of the seven achievements that can be earned.
 
 ### Added
 - A page for each of the seven achievements that can be earned: what it takes, its tiers, the steps, commands to copy, what to do when the badge does not show up, and answers to common questions.
